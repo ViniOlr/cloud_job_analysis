@@ -1,0 +1,10 @@
+{
+    "total_cargos": 4,
+    "total_vagas": 20,
+    "vagas_com_cloud": 9,
+    "provedores_mencionados": {
+        "AWS": 6,
+        "Azure": 2,
+        "Google Cloud": 1
+    }
+}
